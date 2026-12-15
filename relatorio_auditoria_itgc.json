@@ -1,0 +1,31 @@
+{
+  "data_execucao": "2026-12-15 13:00:00",
+  "total_usuarios_auditados": 5,
+  "total_nao_conformidades": 4,
+  "achados": [
+    {
+      "usuario": "ana.silva",
+      "severidade": "ALTO",
+      "controle": "ITGC-IAM-04 (Segregacao de Funcoes - SoD)",
+      "descricao": "Conflito SoD: Solicitar e Aprovar Pagamentos"
+    },
+    {
+      "usuario": "carlos.mendes",
+      "severidade": "CRITICO",
+      "controle": "ITGC-IAM-01 (Revogacao de Desligados)",
+      "descricao": "Conta ativa no Active Directory para colaborador desligado no RH."
+    },
+    {
+      "usuario": "roberto.lima",
+      "severidade": "CRITICO",
+      "controle": "ITGC-IAM-03 (Privilegio e MFA)",
+      "descricao": "Conta no grupo privilegiado DOMAIN_ADMINS sem autenticacao multifator (MFA)."
+    },
+    {
+      "usuario": "juliana.costa",
+      "severidade": "MEDIO",
+      "controle": "ITGC-IAM-02 (Revisao de Inatividade)",
+      "descricao": "Conta ativa sem autenticacao ha 112 dias (limite: 90)."
+    }
+  ]
+}
