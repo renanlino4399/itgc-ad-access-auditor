@@ -1,0 +1,6 @@
+username,nome,departamento,cargo,status_ad,status_rh,dias_sem_logon,grupo_privilegiado,mfa_ativo,perfis_erp
+ana.silva,Ana Silva,Financeiro,Analista Financeiro,ACTIVE,ACTIVE,4,NONE,YES,SOLICITANTE_PAGAMENTO;APROVADOR_PAGAMENTO
+carlos.mendes,Carlos Mendes,Comercial,Executivo de Contas,ACTIVE,TERMINATED,47,NONE,YES,CRM_VENDAS
+roberto.lima,Roberto Lima,Infraestrutura,Analista de Suporte,ACTIVE,ACTIVE,2,DOMAIN_ADMINS,NO,AD_ADMIN
+juliana.costa,Juliana Costa,Compras,Compradora Plena,ACTIVE,ACTIVE,112,NONE,YES,ERP_COMPRAS
+marcos.souza,Marcos Souza,Seguranca,Analista SOC,ACTIVE,ACTIVE,1,SEC_OPERATORS,YES,SIEM_READONLY
